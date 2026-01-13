@@ -14,5 +14,5 @@ endif ()
 
 include(${SDRPP_MODULE_CMAKE})
 
-target_link_libraries(vhfvoiceradio PRIVATE fftw3 ${ITPP_LIBRARY})
+target_link_libraries(vhfvoiceradio PRIVATE fftw3 ${ITPP_LIBRARY} sdrpp_core volk)
 target_include_directories(vhfvoiceradio PRIVATE "src/" "mbelib/")
