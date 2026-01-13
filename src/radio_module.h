@@ -210,6 +210,7 @@ namespace dsp {
                 }
                 if (states[ln]) { last = ln; }
             }
+            return NULL;
         }
 
         Processor<T, T>* blockAfter(Processor<T, T>* block) {
